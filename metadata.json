@@ -1,0 +1,6 @@
+{
+  "name": "LLM & RAG Complete Student Learning Notes",
+  "description": "Strict PDF-only learning workspace, RAG study assistant, quizzes, flashcards, and interview preparation grounded exclusively in your uploaded LLM & RAG student notes PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
